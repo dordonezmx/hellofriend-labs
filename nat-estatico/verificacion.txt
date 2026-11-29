@@ -1,0 +1,9 @@
+! En R1
+show ip nat translations
+show ip nat statistics
+debug ip nat          ! apagar con: undebug all
+clear ip nat translation *
+show ip interface brief
+
+! En el Web Server (antes y despues de configurar NAT)
+debug ip packet       ! apagar con: undebug all
